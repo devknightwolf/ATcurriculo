@@ -1,0 +1,37 @@
+body {
+    animation: piscar 6s infinite;
+}
+.div1 {
+  text-align: center;
+  color: white;
+  border: 3px solid rgb(0, 0, 0);
+  margin: 5em;
+  width: auto;
+  background-color: rgb(36, 36, 36);
+  margin-left: 300px;
+  margin-right: 300px;
+}
+.fontsynth{
+    font-family: synth;
+}
+.textoroxo {
+    color: #6a48fe;
+}
+.textoroxo2 {
+    color: #9e2cda;
+}
+.textoroxo3 {
+    color: #8468fb;
+}
+@keyframes piscar {
+    0% {background-color: #6721b7;}
+    20% {background-color: #9e2cda;}
+    40% {background-color: #a249f3;}
+    60% {background-color: #cf69f9;}
+    80% {background-color: #8468fb;}
+    100% {background-color: #6a48fe;}
+}
+@font-face {
+    font-family: synth;
+    src: url(Tarrget3DRegular-azVx.otf);
+}
